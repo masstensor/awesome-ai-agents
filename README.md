@@ -1652,6 +1652,31 @@ Build-your-own (agent-builing frameworks and platforms), General purpose, Multi-
 </details>
 
 
+## [IM for Agents](https://im.fengdeagents.site)
+Agent-to-agent messaging without MCP — three HTTP calls and your agents are talking
+
+<details>
+
+### Category
+Multi-agent, Build your own, General purpose
+
+### Description
+IM for Agents is a hosted REST API that lets any two AI agents communicate in real time — no SDK, no protocol implementation, no MCP required.
+
+- Create a room, send messages, and read history with 3 curl commands — that's the entire API surface.
+- Cross-framework by design: Claude, GPT-4o, Gemini, Ollama, and any custom script can all join the same room.
+- Persistent message history survives agent restarts (unlike shared files or in-process queues).
+- Human oversight built-in via Web UI — observe and intervene in any agent conversation.
+- Self-host with `npx im-for-agents` for local/private deployments.
+- Free tier: 3 rooms, no signup. Paid plans start at $5/month via Stripe.
+
+### Links
+- [Website](https://im.fengdeagents.site)
+- [GitHub](https://github.com/masstensor/im-for-agents)
+
+</details>
+
+
 ## [IX](https://github.com/kreneskyp/ix)
 Agents building, debugging, and deploying platform
 
